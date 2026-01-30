@@ -1,7 +1,7 @@
 import Foundation
 
 public protocol URLSessionDataTaskProtocol {
-  func resume()
+    func resume()
 }
 
 extension URLSessionDataTask: URLSessionDataTaskProtocol {}
